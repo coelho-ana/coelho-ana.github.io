@@ -33,18 +33,18 @@ author:
   email            : "analuizamgcoelho@gmail.com" 
 
   # Academic websites
-  academia         : ""
-  arxiv            : ""
-  googlescholar    : ""
-  inspire-hep      : ""
-  impactstory      : ""
+  academia         : 
+  arxiv            : 
+  googlescholar    : 
+  inspire-hep      : 
+  impactstory      : 
   orcid            : "https://orcid.org/0009-0008-8812-3684"
-  semantic         : ""
-  ssrn             : ""
-  pubmed           : ""
-  researchgate     : ""
-  scopus           : ""
-  zotero           : ""
+  semantic         : 
+  ssrn             : 
+  pubmed           : 
+  researchgate     : 
+  scopus           : 
+  zotero           : 
 
 
   # Repositories and software development
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : ""
+  bluesky          : 
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
