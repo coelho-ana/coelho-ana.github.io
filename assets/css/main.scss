@@ -62,3 +62,16 @@
   text-align: justify;
   hyphens: auto;
 }
+
+
+/* Minimalist footer */
+.page__footer {
+  background-color: #f5f7fa;
+  border-top: 1px solid #dce3eb;
+  color: #65758b;
+  font-size: 0.8em;
+}
+
+.page__footer-follow {
+  display: none;
+}
