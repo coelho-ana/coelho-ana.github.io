@@ -86,7 +86,9 @@ This paper examines how vertical contractual arrangements shape technological di
 
 *Department of Economic Studies (DEE), CADE.*
 
+### Infrastructure sharing between telecommunications companies and electricity distributors
 
+*Department of Economic Studies (DEE), CADE.*
 
 
 ## Work in Progress
