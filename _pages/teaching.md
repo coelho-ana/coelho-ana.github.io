@@ -22,7 +22,7 @@ Prof. Marcelo Colomer.
 
 ## Workshops
 
-**Agent-Based Modeling | 2026**
+**Workshop Agent-Based Modeling | 2026**
 
 Internal methodological workshop at the Brazilian Competition Authority (CADE).
 
