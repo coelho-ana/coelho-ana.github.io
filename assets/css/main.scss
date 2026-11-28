@@ -38,6 +38,26 @@
 ;
 
 /* Justified text */
+
+/* Typography */
+.page__content p {
+  font-size: 0.95em;
+  line-height: 1.65;
+  margin-bottom: 1.2em;
+}
+
+/* Heading colors */
+.page__title {
+  color: #244A73;
+}
+
+.page__content h2 {
+  color: #315D85;
+}
+
+.page__content h3 {
+  color: #426B91;
+}
 .page__content p {
   text-align: justify;
   hyphens: auto;
