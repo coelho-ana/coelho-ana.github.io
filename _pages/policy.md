@@ -8,18 +8,16 @@ My experience at the Department of Economic Studies (DEE) of the Brazilian Compe
 
 ## Selected Cases and Economic Studies
 
-- Agricultural biotechnology – Bayer/Monsanto (2018-present)
-- Payment services – ABBT against iFood (2022-present)
-- Brewing – Heineken against Ambev (2022-2023)
-- Construction materials – Knauf/Trevo (2023-2024)
-- Biofuels – Ethanol cartel investigation (2021-2024)
-- Healthcare – Cartel investigation (2016-2024)
-- Pet retail – Petz/Cobasi (2024-2025)
-- Digital platforms – Food-delivery services (2025-2026)
+- Bayer (2018-present) – Agricultural biotechnology
+- ABBT against iFood (2022-present) – Payment services
+- Heineken against Ambev (2022-2023) – Brewing
+- Knauf/Trevo (2023-2024) – Construction materials
+- Ethanol cartel investigation (2021-2024) – Biofuels
+- Cartel investigation (2016-2024) – Healthcare
+- Petz/Cobasi (2024-2025) – Pet retail
+- Food-delivery services (2025-2026) – Digital platforms
 
 ## Additional Contributions to Competition Analysis
 
 - Air transportation – Competitive dynamics and potential price coordination (2024)
 - Telecommunications and energy – Infrastructure sharing (2026)
-- Air transportation – Competitive dynamics and potential price coordination
-- Telecommunications and energy – Infrastructure sharing 
